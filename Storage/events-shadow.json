@@ -14,18 +14,6 @@
   },
   "events": [
     {
-      "id": "evt_2026_1129_pinheiros-renas",
-      "name": "Pinheiros, Renas e outras cenas",
-      "tag": "art",
-      "date": "2026-11-29T11:30:00+00:00",
-      "location": "Oficina Josefina, Av. de Camilo 224, Porto",
-      "price": "€22.00 (child+adult pair) / €18.00 extra child / €13.00 extra adult",
-      "description": "Family Christmas-themed clay-craft workshop at Oficina Josefina — knead, stretch and glue clay to make holiday ornaments and décor, suitable for children ages 3+.",
-      "url": "https://www.oficinajosefina.com/event-details/pinheiros-renas-e-outras-cenas",
-      "interest_rate": 15,
-      "interest_rate_reason": "Family/child-oriented Christmas-ornament workshop (child+adult pricing) — mirrors already-shadowed family workshop pattern, weak match to positive story 4's personal adult craft experience."
-    },
-    {
       "id": "evt_2027_0128_apth-isth-workshop",
       "name": "APTH–ISTH Workshop 2027 (Thrombosis & Haemostasis)",
       "tag": "science",
