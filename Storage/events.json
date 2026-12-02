@@ -280,6 +280,18 @@
       "interest_rate_reason": "Free, well-structured recurring pub quiz — organized low-key social/competitive format, low-risk and welcoming to newcomers."
     },
     {
+      "id": "evt_2026_1231_porto-reveillon",
+      "name": "Porto Réveillon 2027 (13th edition)",
+      "tag": "nightlife",
+      "date": "2026-12-31T23:00:00+00:00",
+      "location": "Alfândega do Porto, Rua Nova da Alfândega, 4050-430 Porto",
+      "price": "Party from €20 (until 8 Dec; later phases higher); Gala dinner + party from €165",
+      "description": "Large ticketed New Year's Eve party on the Douro riverbank with main-room DJs, VIP areas and optional gala dinner (doors 20:00) before the party (23:00–06:00). Party ticket includes a sparkling-wine toast before midnight. Under-18s not admitted. Lineup not yet published.",
+      "url": "https://www.portoreveillon.pt/bilhetes",
+      "interest_rate": 35,
+      "interest_rate_reason": "Public, cheap-entry NYE party avoids negative stories 4/5, but mass crowded format risks negative story 2; no positive story strongly matched."
+    },
+    {
       "id": "evt_2027_0106_cirque-du-soleil-ovo",
       "name": "Cirque du Soleil – OVO (Porto Premiere)",
       "tag": "performance",
@@ -326,6 +338,18 @@
       "url": "https://www.covest.events/",
       "interest_rate": 45,
       "interest_rate_reason": "Structured business/investment forum with built-in curated networking sessions echoes positive story 1's business focus, but the application-only screening, unpublished pricing and dealmaking-over-skill-building emphasis add uncertainty and temper the match."
+    },
+    {
+      "id": "evt_2027_0128_square-2027-guimaraes",
+      "name": "SQUARE 2027 – Square by Day Guimarães",
+      "tag": "music",
+      "date": "2027-01-28T16:00:00+00:00",
+      "location": "Five venues across Guimarães (part of SQUARE festival, 27–30 Jan, hub in Braga)",
+      "price": "Price not published (2025 passes were €15–€50)",
+      "description": "Day of five concerts (16:00–22:00) across Guimarães by SQUARE, the Atlantic independent-music convention-festival by Lovers & Lollypops. Announced artists include Anna Vis, Carme López, Chisara, Gisela Mabel, iD-sus, Land Whales, Nico Espinoza and TRAVO. Main concert day and club nights in Braga on 30 Jan; ~50 km from Porto.",
+      "url": "https://www.viralagenda.com/pt/events/1884680/square-2027-guimaraes",
+      "interest_rate": 60,
+      "interest_rate_reason": "Small-venue indie showcase gigs, wander and listen without obligation — matches positive story 5; day-trip distance slightly reduces appeal."
     },
     {
       "id": "evt_2027_0129_udo",
@@ -460,6 +484,18 @@
       "interest_rate_reason": "Large-scale wine-tasting fair with masterclasses — strong resonance with the tastings dimension and positive story 2's wine appeal, tempered by crowded commercial-fair scale compared to an intimate guided regional tour."
     },
     {
+      "id": "evt_2027_0313_ana-carolina-25-anas",
+      "name": "Ana Carolina – 25 Anas",
+      "tag": "music",
+      "date": "2027-03-13T21:30:00+00:00",
+      "location": "Coliseu Porto Ageas, R. de Passos Manuel 137, Porto",
+      "price": "Price not published on official sources (tickets via Malpevent)",
+      "description": "Brazilian singer-songwriter Ana Carolina's 25-year career tour, a show in five parts (History, Passion, Memory, Reunion, Celebration). Portuguese-language. Lisbon date 12 Mar.",
+      "url": "https://dnbrasil.dn.pt/cultura-dn-brasil/ana-carolina-inclui-portugal-na-turn-de-25-anos",
+      "interest_rate": 45,
+      "interest_rate_reason": "Live concert in a classic venue fits positive story 5, but large Portuguese-language pop show is less of a draw than a small-venue gig."
+    },
+    {
       "id": "evt_2027_0315_leo-middea-hard-club",
       "name": "Leo Middea – Hard Club",
       "tag": "music",
@@ -470,6 +506,18 @@
       "url": "https://www.songkick.com/concerts/43422094-leo-middea-at-hard-club",
       "interest_rate": 52,
       "interest_rate_reason": "Mid-size club gig, low-pressure listening — partial match for positive story 5; Portuguese-language singer-songwriter is a less certain draw."
+    },
+    {
+      "id": "evt_2027_0316_pineapple-thief",
+      "name": "The Pineapple Thief – An Evening With (Far and Wide Tour)",
+      "tag": "music",
+      "date": "2027-03-16T21:00:00+00:00",
+      "location": "Casa da Música, Av. da Boavista 604-610, Porto",
+      "price": "Price not published (tickets via Ticketline)",
+      "description": "UK progressive rock band (with drummer Gavin Harrison of Porcupine Tree/King Crimson) presenting new album 'Far and Wide' in a 2h+ 'evening with' set including an acoustic segment. One of two Portugal dates (Lisbon 14 Mar). English-language. Start time not yet published (21:00 placeholder).",
+      "url": "https://eternal-terror.com/?p=82754",
+      "interest_rate": 68,
+      "interest_rate_reason": "Seated live rock show in an acoustically top venue, just enjoy the music — strong match for positive story 5; no social obligation."
     },
     {
       "id": "evt_2027_0325_jimmy-carr-coliseu-porto",
