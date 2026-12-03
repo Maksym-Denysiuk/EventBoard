@@ -16,6 +16,30 @@
   },
   "events": [
     {
+      "id": "evt_2026_1203_ai-engineering-porto-2",
+      "name": "AI Engineering Porto #2: Who Still Reads the Code?",
+      "tag": "tech",
+      "date": "2026-12-03T18:00:00+00:00",
+      "location": "DeHouse Península, Praça do Bom Sucesso 159, Piso 1, Porto",
+      "price": "Free (registration required; currently full — waitlist open)",
+      "description": "In-person English-language AI engineering meetup asking whether AI-assisted code still needs human reading when it follows a well-defined spec. Opening talk by Rui Silva (AI Engineer, PowerHive), then a discussion with José Pedro Silva (R&D Director, Critical Manufacturing), audience Q&A and open discussion; doors and food from 18:00, close 20:30. ~51 going on Luma.",
+      "url": "https://luma.com/igftb2ru",
+      "interest_rate": 55,
+      "interest_rate_reason": "Structured AI talk + moderated discussion with named speakers fits positive story 1 and avoids negative story 3; held back by being full (waitlist only) and engineering- rather than business-focused."
+    },
+    {
+      "id": "evt_2026_1203_growth-talks-b2b-outbound-ai",
+      "name": "Growth Talks: Building a B2B Outbound Engine with AI & Automation",
+      "tag": "business",
+      "date": "2026-12-03T18:00:00+00:00",
+      "location": "Founders Founders, R. de Godim 389, Porto",
+      "price": "€6 (includes one drink; optional €6 mezze box)",
+      "description": "Small interactive session (capped at 20 people) on B2B go-to-market: how a modern outbound engine works — finding the right contacts, AI-personalised emails, LinkedIn strategy and handling replies — hosted by Tunahan Tolga Yıldız (founder, TechSales). Arrival 18:00, talk 18:30, open conversation 18:45, networking 19:30.",
+      "url": "https://luma.com/as7fco4i",
+      "interest_rate": 68,
+      "interest_rate_reason": "Small, structured talk on selling expertise with AI sales tooling — strong match to positive story 1; cheap and hosted, so negative stories 3 and 5 don't apply."
+    },
+    {
       "id": "evt_2026_1203_lemonade-standup",
       "name": "A Lemonade Stand-up Comedy",
       "tag": "performance",
@@ -38,6 +62,18 @@
       "url": "https://www.teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
       "interest_rate": 78,
       "interest_rate_reason": "Seated theatre gig with good sound, 1 hour, low price, no need to talk to anyone — matches positive story 5 (and 4); no negative-story signals."
+    },
+    {
+      "id": "evt_2026_1204_steal-the-ai-workflow",
+      "name": "Steal the AI Workflow by Porto AI Builders",
+      "tag": "tech",
+      "date": "2026-12-04T17:45:00+00:00",
+      "location": "The Social Hub Porto, Praça de Dom João I 80, Porto",
+      "price": "Free (registration required)",
+      "description": "Two experienced builders demo their real day-to-day AI workflows — tools, prompts and shortcuts — followed by a networking segment led by SYNC, community Show & Tell slots and open networking. Hosted by Porto AI Week, Gonçalo Hall and NomadX; aimed at founders, developers, designers and marketers. Doors 17:45, workflows 18:00 and 18:30. ~69 going on Luma.",
+      "url": "https://luma.com/2ktwqli3",
+      "interest_rate": 72,
+      "interest_rate_reason": "Practical AI workshop-style demos with a clear agenda — direct match to positive story 1's AI workshops/trending topics; structured format avoids negative story 3, free avoids story 5."
     },
     {
       "id": "evt_2026_1204_linocut-printmaking",
@@ -400,6 +436,18 @@
       "interest_rate_reason": "Public, cheap-entry NYE party avoids negative stories 4/5, but mass crowded format risks negative story 2; no positive story strongly matched."
     },
     {
+      "id": "evt_2027_0101_passagem-de-ano-wow",
+      "name": "Passagem de Ano no WOW (New Year's Eve at World of Wine)",
+      "tag": "nightlife",
+      "date": "2027-01-01T00:00:00+00:00",
+      "location": "WOW – World of Wine, Rua do Choupelo 39, Vila Nova de Gaia",
+      "price": "€60 party ticket; restaurant NYE dinner reservations include entry; VIP bistro table (4 pax) €300",
+      "description": "New Year's Eve 2026→2027 at WOW's riverside wine quarter in Gaia: special Réveillon menus in each restaurant with wine/sparkling pairings, midnight fireworks with views over Porto and the Douro, then the party continues in Lodge 6 with music and dancing until 04:00. Line-up not published. Details per Time Out Porto (official WOW page blocked automated access).",
+      "url": "https://www.timeout.pt/porto/pt/noite/passagem-de-ano-no-wow",
+      "interest_rate": 36,
+      "interest_rate_reason": "Organised, ticketed NYE with views and fireworks is effortless (positive story 2), but risks crowding and premium-priced generic party feel (negative stories 2 and 5)."
+    },
+    {
       "id": "evt_2027_0106_cirque-du-soleil-ovo",
       "name": "Cirque du Soleil – OVO (Porto Premiere)",
       "tag": "performance",
@@ -685,6 +733,30 @@
       "url": "https://bsidesporto.org/",
       "interest_rate": 30,
       "interest_rate_reason": "Structured talks/workshops on a trending topic touch positive story 1, but deep security niche, not business or AI-selling focused"
+    },
+    {
+      "id": "evt_2027_0507_ry-x-coliseu-porto",
+      "name": "RY X – DUSK Tour (Porto)",
+      "tag": "music",
+      "date": "2027-05-07T21:00:00+01:00",
+      "location": "Coliseu Porto Ageas, R. de Passos Manuel 137, Porto",
+      "price": "€28–€45 (VIP Soundcheck pack €130)",
+      "description": "Australian indie-folk/ambient artist RY X presents his new album DUSK (due February 2027) — minimal, atmospheric indie folk with subtle electronics. Doors 20:00, show 21:00. Fever exclusive; under-16s only with a guardian.",
+      "url": "https://feverup.com/m/677131/en",
+      "interest_rate": 62,
+      "interest_rate_reason": "Immersive live show where you can just listen and soak in the room — positive story 5; larger hall than a small venue keeps it from scoring higher."
+    },
+    {
+      "id": "evt_2027_0512_rodrigo-y-gabriela-ourhome",
+      "name": "Rodrigo y Gabriela – OurHome Tour (Porto)",
+      "tag": "music",
+      "date": "2027-05-12T21:00:00+01:00",
+      "location": "Casa da Música (Sala Suggia), Av. da Boavista 604-610, Porto",
+      "price": "€30–€35",
+      "description": "The Mexican acoustic guitar duo returns to Portugal for the first time in about a decade (Porto since 2023) on the tour for their album OurHome — high-energy rhythmic flamenco/rock/metal-infused guitar work. Porto date follows Lisbon's Capitólio on 11 May. Ticket prices per Echo Boomer (June 2026 announcement); 21:00 start per ticket listings.",
+      "url": "https://echoboomer.pt/lisboa-porto-recebem-rodrigo-y-gabriela/",
+      "interest_rate": 70,
+      "interest_rate_reason": "High-energy live instrumental gig with great acoustics, no social obligation — strong positive story 5; fair price avoids negative story 5."
     },
     {
       "id": "evt_2027_0513_sim-conference-2027",
