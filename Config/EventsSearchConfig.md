@@ -39,8 +39,9 @@ Using the tag keys already defined in `Requirements/events-schema-example.md`:
 | `performance` | Entertainment | Non-music live performance spectacles — circus, stand-up comedy, theatre, dance and other staged shows that aren't primarily music- or workshop-driven |
 | `science` | Professional / Educational | Health, longevity, and general-science conferences, talks and public lectures, distinct from business/AI-focused tech events |
 | `film` | Entertainment | Film festivals and cinema programming — screenings, retrospectives, festival passes; distinct from `performance`'s live staged shows |
+| `immersive-game` | Entertainment | Interactive role-play experiences such as murder-mystery dinners and live story-driven games where participants play characters and solve a plot. |
 
-Do not introduce new tag keys without updating this map and the schema's `tags` object together. New keys added across recent revisions: `tournament`, `nightlife`, `trips`, `neighborhood-day`, `performance`, `science`, `film` (and `music` promoted from conditional to standalone; `art` expanded to cover master-classes, tastings, and crafting).
+Do not introduce new tag keys without updating this map and the schema's `tags` object together. New keys added across recent revisions: `immersive-game` (auto-created 2026-12-04), `tournament`, `nightlife`, `trips`, `neighborhood-day`, `performance`, `science`, `film` (and `music` promoted from conditional to standalone; `art` expanded to cover master-classes, tastings, and crafting).
 
 ## TAG_MATCH_THRESHOLD
 50
