@@ -12,57 +12,10 @@
     "neighborhood-day": "Neighborhood Day",
     "performance": "Performance",
     "science": "Science",
-    "film": "Film"
+    "film": "Film",
+    "immersive-game": "Immersive Game"
   },
   "events": [
-    {
-      "id": "evt_2026_1203_ai-engineering-porto-2",
-      "name": "AI Engineering Porto #2: Who Still Reads the Code?",
-      "tag": "tech",
-      "date": "2026-12-03T18:00:00+00:00",
-      "location": "DeHouse Península, Praça do Bom Sucesso 159, Piso 1, Porto",
-      "price": "Free (registration required; currently full — waitlist open)",
-      "description": "In-person English-language AI engineering meetup asking whether AI-assisted code still needs human reading when it follows a well-defined spec. Opening talk by Rui Silva (AI Engineer, PowerHive), then a discussion with José Pedro Silva (R&D Director, Critical Manufacturing), audience Q&A and open discussion; doors and food from 18:00, close 20:30. ~51 going on Luma.",
-      "url": "https://luma.com/igftb2ru",
-      "interest_rate": 55,
-      "interest_rate_reason": "Structured AI talk + moderated discussion with named speakers fits positive story 1 and avoids negative story 3; held back by being full (waitlist only) and engineering- rather than business-focused."
-    },
-    {
-      "id": "evt_2026_1203_growth-talks-b2b-outbound-ai",
-      "name": "Growth Talks: Building a B2B Outbound Engine with AI & Automation",
-      "tag": "business",
-      "date": "2026-12-03T18:00:00+00:00",
-      "location": "Founders Founders, R. de Godim 389, Porto",
-      "price": "€6 (includes one drink; optional €6 mezze box)",
-      "description": "Small interactive session (capped at 20 people) on B2B go-to-market: how a modern outbound engine works — finding the right contacts, AI-personalised emails, LinkedIn strategy and handling replies — hosted by Tunahan Tolga Yıldız (founder, TechSales). Arrival 18:00, talk 18:30, open conversation 18:45, networking 19:30.",
-      "url": "https://luma.com/as7fco4i",
-      "interest_rate": 68,
-      "interest_rate_reason": "Small, structured talk on selling expertise with AI sales tooling — strong match to positive story 1; cheap and hosted, so negative stories 3 and 5 don't apply."
-    },
-    {
-      "id": "evt_2026_1203_lemonade-standup",
-      "name": "A Lemonade Stand-up Comedy",
-      "tag": "performance",
-      "date": "2026-12-03T21:00:00+00:00",
-      "location": "Nope Bar, R. de Miguel Bombarda 316, Porto",
-      "price": "Free",
-      "description": "English-language stand-up comedy night with fresh material at a small bar on Miguel Bombarda. Language: English.",
-      "url": "https://www.agenda-porto.pt/en/evento/a-lemonade-stand-up-comedy-1796204864081/",
-      "interest_rate": 40,
-      "interest_rate_reason": "Free, low-commitment English show where you just watch — mild fit with positive story 5's no-pressure enjoyment, but unstructured bar setting edges toward negative story 3."
-    },
-    {
-      "id": "evt_2026_1203_panda-bear-sonic-boom",
-      "name": "Panda Bear & Sonic Boom: A ? of WHEN",
-      "tag": "music",
-      "date": "2026-12-03T21:30:00+00:00",
-      "location": "Rivoli Grand Auditorium, Teatro Municipal do Porto – Rivoli, Praça D. João I, 4000-295 Porto",
-      "price": "€12",
-      "description": "Panda Bear and Sonic Boom bring their second album together to Rivoli: a ~1 hour set of harp loops, steel drums, pedal steel and mariachi touches, turning online fatigue and unease into joyful communal music. Age rating 6+.",
-      "url": "https://www.teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
-      "interest_rate": 78,
-      "interest_rate_reason": "Seated theatre gig with good sound, 1 hour, low price, no need to talk to anyone — matches positive story 5 (and 4); no negative-story signals."
-    },
     {
       "id": "evt_2026_1204_steal-the-ai-workflow",
       "name": "Steal the AI Workflow by Porto AI Builders",
@@ -98,6 +51,18 @@
       "url": "https://3cket.com/de/event/post-saudade-presents-primitive-internet",
       "interest_rate": 66,
       "interest_rate_reason": "Live gig at a small, good-sound venue (M.Ou.Co) at a fair price — matches positive story 5."
+    },
+    {
+      "id": "evt_2026_1204_fogo-fogo",
+      "name": "Fogo Fogo – Maus Hábitos",
+      "tag": "music",
+      "date": "2026-12-04T21:30:00+00:00",
+      "location": "Maus Hábitos, R. de Passos Manuel 178, 4º Piso, Porto",
+      "price": "€15",
+      "description": "Five-piece Lisbon band blending danceable Afro-Lusophone and Cape Verdean diaspora rhythms with social commentary; second album 'Nha Rikeza' (2024). Doors 21:00, concert 21:30.",
+      "url": "https://shotgun.live/pt-pt/events/fogo-fogo",
+      "interest_rate": 64,
+      "interest_rate_reason": "Live gig at an intimate rooftop-floor club venue with high-energy dance band — strong match to positive story 5; modest ticket avoids negative story 5."
     },
     {
       "id": "evt_2026_1204_will-samson-rca",
@@ -136,6 +101,18 @@
       "interest_rate_reason": "Rental-kart amateur sprint round — direct match to positive story 3's proactive-adrenaline karting activity; unconfirmed venue/time is a minor negative-story-2 uncertainty risk."
     },
     {
+      "id": "evt_2026_1205_o-meu-jarro-e-maior-que-o-teu",
+      "name": "O Meu Jarro é Maior que o Teu (Vase Ceramics Workshop)",
+      "tag": "art",
+      "date": "2026-12-05T10:00:00+00:00",
+      "location": "BASE atelier, R. de Anselmo Braancamp 550, Porto",
+      "price": "€45",
+      "description": "3-hour hands-on ceramics workshop (10:00–13:00): model a vase, add textures and paint with coloured underglazes. Beginners and experienced welcome; 12+. Instruction language not stated.",
+      "url": "https://www.filipaviana.com/ceramicajarrasform",
+      "interest_rate": 72,
+      "interest_rate_reason": "Small-group pottery session where you make something with your hands at a relaxed pace — direct match to positive story 4."
+    },
+    {
       "id": "evt_2026_1205_little-blue-christmas-cyanotypes",
       "name": "A Little Blue Christmas – Ceramic Cyanotypes Workshop",
       "tag": "art",
@@ -158,6 +135,30 @@
       "url": "https://rieraalta.com/velas-jasmonite-e-po-ceramico-workshop-presencial/",
       "interest_rate": 72,
       "interest_rate_reason": "Hands-on candle/jesmonite crafting, small group, take home what you made — strong match for positive story 4."
+    },
+    {
+      "id": "evt_2026_1205_rapidinhas-de-dezembro",
+      "name": "Rapidinhas de Dezembro (3-hour Ceramics Workshop)",
+      "tag": "art",
+      "date": "2026-12-05T15:00:00+00:00",
+      "location": "Ó! Cerâmica, R. de Adolfo Casais Monteiro 61, Porto",
+      "price": "€45 per person (materials included)",
+      "description": "3-hour ceramics workshop where each participant builds a piece from start to finish; all make the same type of piece. Sessions run 5–26 Dec 2026 — book by email (ceramica@ogaleria.com), pay within 3 days of confirmation. 14+.",
+      "url": "https://www.ceramica.ogaleria.com/",
+      "interest_rate": 66,
+      "interest_rate_reason": "Guided small-group clay workshop, finished piece to take home — matches positive story 4; email-only booking adds slight friction."
+    },
+    {
+      "id": "evt_2026_1205_os-azeitonas-time-out-market",
+      "name": "Os Azeitonas – Acoustic at Time Out Market",
+      "tag": "music",
+      "date": "2026-12-05T15:00:00+00:00",
+      "location": "Time Out Market Porto, Praça de Almeida Garrett (south wing of São Bento Station), Porto",
+      "price": "Free",
+      "description": "Intimate acoustic set of greatest hits by Portuguese pop band Os Azeitonas on a table-stage in the market's outdoor square; opener of Time Out Market's 'À Mesa do Porto' campaign.",
+      "url": "https://www.instagram.com/p/DfsYNmMkWBU/",
+      "interest_rate": 35,
+      "interest_rate_reason": "Live music (positive story 5) but free promo set in a busy food market likely to be crowded and short — leans toward negative story 2."
     },
     {
       "id": "evt_2026_1205_bag-charms-coffee",
@@ -196,6 +197,42 @@
       "interest_rate_reason": "Small-venue experimental live performance blending electronic music and digital art — some resonance with positive story 5's intimate live-set appeal, tempered by the unconventional poem-based format being a less straightforward 'gig' than a standard concert."
     },
     {
+      "id": "evt_2026_1205_stefano-pilia-solo",
+      "name": "Stefano Pilia – Solo (Bom(Barda) Natal)",
+      "tag": "music",
+      "date": "2026-12-05T18:30:00+00:00",
+      "location": "Garagem 271, Rua do Rosário 271, Porto",
+      "price": "Free",
+      "description": "Italian guitarist/composer Stefano Pilia plays a ~50-minute solo set for electric guitar and electronics — drone textures meeting early and chamber music — from 'Spiralis Aurea' and 'Lacinia', part of the Bom(Barda) Natal programme.",
+      "url": "https://quarteiraocriativo.pt/stefano-pilia-a-solo-bombarda-natal-2026/",
+      "interest_rate": 50,
+      "interest_rate_reason": "Small-room live set where you can just listen (positive story 5); experimental drone and short 50-min length limit appeal."
+    },
+    {
+      "id": "evt_2026_1205_fjords-heavy-night-al859",
+      "name": "Fjords + Vengeful Fate + Jardim de Cinzas + Ascenscia",
+      "tag": "music",
+      "date": "2026-12-05T19:00:00+00:00",
+      "location": "Espaço AL859, R. da Alegria 859, Porto",
+      "price": "€7",
+      "description": "Heavy-music night with four local bands (Fjords, Vengeful Fate, Jardim de Cinzas, Ascenscia) at a small independent space. 14+. Info via organiser Instagram; no online ticketing.",
+      "url": "https://www.instagram.com/p/DfCtGTWDbge/",
+      "interest_rate": 50,
+      "interest_rate_reason": "Cheap small-venue live gig fits positive story 5; local underground lineup and Instagram-only info make sound/quality less certain."
+    },
+    {
+      "id": "evt_2026_1205_tres-tristes-tigres-plano-b",
+      "name": "Três Tristes Tigres – Plano B 20th Anniversary",
+      "tag": "music",
+      "date": "2026-12-05T22:30:00+00:00",
+      "location": "Plano B, R. Cândido dos Reis 30, Porto",
+      "price": "€16",
+      "description": "Cult Portuguese band Três Tristes Tigres (formed early 1990s; new album 'ARCA', 2025) play Plano B on the club's 20th-anniversary night, followed by a club night.",
+      "url": "https://dice.fm/event/pyx6y8-20-aniversrio-trs-tristes-tigres-concerto-5th-dec-plano-b-porto-tickets?lng=pt",
+      "interest_rate": 62,
+      "interest_rate_reason": "Live gig at a small club with party energy afterwards — matches positive story 5; Portuguese-language act and late start slightly reduce fit."
+    },
+    {
       "id": "evt_2026_1206_oficina-josefina-experimentar-luzes",
       "name": "Experimentar Luzes",
       "tag": "art",
@@ -206,6 +243,18 @@
       "url": "https://www.oficinajosefina.com/",
       "interest_rate": 60,
       "interest_rate_reason": "Hands-on exploratory craft workshop, small-group and low-pressure — matches positive story 4's craft-workshop appeal."
+    },
+    {
+      "id": "evt_2026_1206_ceramica-ao-domingo",
+      "name": "Cerâmica ao Domingo (Sunday Ceramics Session)",
+      "tag": "art",
+      "date": "2026-12-06T11:00:00+00:00",
+      "location": "doBarro, R. da Alegria 246, Porto",
+      "price": "€40",
+      "description": "Relaxed 2-hour guided clay session (11:00–13:00) for friends, families and groups to experiment at their own pace; no experience needed. Listed as in English; 6+.",
+      "url": "https://dobarro.art/",
+      "interest_rate": 66,
+      "interest_rate_reason": "English-language, no-pressure hands-on clay session — matches positive story 4; family-oriented mix slightly dilutes it."
     },
     {
       "id": "evt_2026_1206_oficina-josefina-globos-de-neve",
@@ -364,6 +413,18 @@
       "interest_rate_reason": "Passive live orchestral evening with live illustration, no decisions required (positive stories 2 and 5); family-oriented seasonal format limits the energy-in-the-room appeal"
     },
     {
+      "id": "evt_2026_1219_booze-n-brains-brunch-holiday",
+      "name": "Booze n' Brains Brunch – Holiday Edition (Trivia Brunch)",
+      "tag": "tournament",
+      "date": "2026-12-19T12:00:00+00:00",
+      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
+      "price": "€25 per person (brunch, bottomless mimosas, coffee, dessert)",
+      "description": "English-language festive adult trivia brunch (12:00–15:00): teams of three or singles seated in mixed tables, brunch dishes, bottomless mimosas and prizes.",
+      "url": "https://www.look-sharp.net/events/p/boozebrunchtrivia",
+      "interest_rate": 50,
+      "interest_rate_reason": "Structured, hosted English quiz with food included — fits positive story 4's relaxed small-group feel and avoids negative story 3; trivia itself is a moderate draw."
+    },
+    {
       "id": "evt_2026_1219_ana-garcia-martins-insuficiente",
       "name": "Ana Garcia Martins — \"Insuficiente\"",
       "tag": "performance",
@@ -398,6 +459,30 @@
       "url": "https://calendariokarting.pt/events/kas-sprint-cup-2026-event-11",
       "interest_rate": 82,
       "interest_rate_reason": "Rental-kart amateur sprint round — direct match to positive story 3's proactive-adrenaline karting activity."
+    },
+    {
+      "id": "evt_2026_1226_family-enduro-cabo-do-mundo",
+      "name": "2ª edição Family Enduro (Karting Endurance Race)",
+      "tag": "sports",
+      "date": "2026-12-26T14:00:00+00:00",
+      "location": "Kartódromo Cabo do Mundo, Matosinhos",
+      "price": "Entry fee not published — contact Matosinhos Sport (geral@matosinhosport.pt)",
+      "description": "Second edition of a karting endurance race at the Cabo do Mundo track, listed by Matosinhos Sport. Participation rules and fee not yet published.",
+      "url": "https://www.matosinhosport.pt/eventos/evento/2-edicao-family-enduro",
+      "interest_rate": 72,
+      "interest_rate_reason": "Karting endurance race — direct adrenaline match to positive story 3; unpublished fee and entry rules keep it below top tier."
+    },
+    {
+      "id": "evt_2026_1226_mulled-wine-boardgames",
+      "name": "Mulled Wine & Boardgames (Holiday Game Night)",
+      "tag": "tournament",
+      "date": "2026-12-26T19:00:00+00:00",
+      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
+      "price": "€6 entry",
+      "description": "Holiday board-game night (19:00–22:30) with seasonal hot drinks at an English-speaking café; limited spots. Repeats Sat 2 Jan 2027.",
+      "url": "https://www.look-sharp.net/events/p/mulledwineboardgame",
+      "interest_rate": 45,
+      "interest_rate_reason": "Low-cost, low-pressure social games night (positive story 4's relaxed pace) — modest novelty, no physical/new experience."
     },
     {
       "id": "evt_2026_1227_memo-karting-ronda5",
@@ -460,6 +545,18 @@
       "interest_rate_reason": "Fully guided, acclaimed circus spectacle where the audience simply shows up and watches — strong match to positive story 2's no-decisions resting ideal; premium price is justified by unique production quality rather than generic (avoiding negative story 5)."
     },
     {
+      "id": "evt_2027_0109_murder-on-the-dancefloor",
+      "name": "Murder Mystery: Murder on the Dancefloor (1970s Disco)",
+      "tag": "immersive-game",
+      "date": "2027-01-09T19:30:00+00:00",
+      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
+      "price": "€30 per person (3-course dinner + drink)",
+      "description": "Interactive 70s-disco murder-mystery dinner (arrive 19:15, 19:30–22:30): each guest gets a character, examines clues and hunts the culprit over a 3-course dinner. 12 spots; solo or with friends; costume optional.",
+      "url": "https://www.look-sharp.net/events/p/murder-mystery-disco",
+      "interest_rate": 62,
+      "interest_rate_reason": "Small-group guided quest with dinner included and the story run for you — matches positive story 4 ('quest') and story 2's 'just show up' principle."
+    },
+    {
       "id": "evt_2027_0116_lisbon-film-orchestra-our-stories",
       "name": "Lisbon Film Orchestra – Our Stories",
       "tag": "music",
@@ -470,6 +567,18 @@
       "url": "https://www.superbockarena.pt/evento/lisbon-film-orchestra-our-stories/",
       "interest_rate": 65,
       "interest_rate_reason": "Large-scale orchestral spectacle with 120 performers — passive, immersive live-music experience matching positive story 5, arena scale caps the intimacy."
+    },
+    {
+      "id": "evt_2027_0123_new-year-vision-board-workshop",
+      "name": "New Year Vision Board Workshop",
+      "tag": "art",
+      "date": "2027-01-23T15:30:00+00:00",
+      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
+      "price": "€20 (materials + €5 café credit)",
+      "description": "3-hour creative workshop (15:30–18:30) to build a personal 2027 vision board; materials included.",
+      "url": "https://www.look-sharp.net/events/p/createconnect",
+      "interest_rate": 32,
+      "interest_rate_reason": "Relaxed small-group making session touches positive story 4, but collage/self-reflection is a weak 'new physical experience'."
     },
     {
       "id": "evt_2027_0123_resistencia-concerto-ano-novo",
@@ -638,6 +747,18 @@
       "url": "https://www.essenciadovinho.com/",
       "interest_rate": 60,
       "interest_rate_reason": "Large-scale wine-tasting fair with masterclasses — strong resonance with the tastings dimension and positive story 2's wine appeal, tempered by crowded commercial-fair scale compared to an intimate guided regional tour."
+    },
+    {
+      "id": "evt_2027_0306_salvador-sobral-casa-da-musica",
+      "name": "Salvador Sobral – A Flor do Recomeço",
+      "tag": "music",
+      "date": "2027-03-06T21:30:00+00:00",
+      "location": "Casa da Música (Sala Suggia), Av. da Boavista 604-610, Porto",
+      "price": "€27–€35",
+      "description": "Salvador Sobral presents his fifth album 'A Flor do Recomeço' — his first made entirely of songs by Brazilian writers — in Casa da Música's main hall.",
+      "url": "https://casadamusica.com/event/salvador-sobral-5/?selected_session=54261",
+      "interest_rate": 58,
+      "interest_rate_reason": "Great-sound seated concert where you just enjoy the music (positive story 5); large hall rather than small-venue energy."
     },
     {
       "id": "evt_2027_0313_ana-carolina-25-anas",
