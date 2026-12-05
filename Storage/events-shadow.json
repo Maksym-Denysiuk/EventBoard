@@ -27,6 +27,18 @@
       "interest_rate_reason": "Hands-on craft touches positive story 4, but it's a children's activity in a busy public square with air-dry clay — little adult value, crowded (negative story 2)."
     },
     {
+      "id": "evt_2026_1217_porto-future-tech-networking",
+      "name": "Porto Future Tech – Casual Networking",
+      "tag": "community",
+      "date": "2026-12-17T19:00:00+00:00",
+      "location": "A Fábrica da Picaria, Rua da Picaria 72, Porto",
+      "price": "No fee listed on Meetup",
+      "description": "Fortnightly Thursday meetup (19:00–21:00) where tech workers gather at a bar to build their networks and chat about new trends. No speakers or agenda. Listing in Portuguese and English.",
+      "url": "https://www.meetup.com/porto-future-tech/events/317569553/",
+      "interest_rate": 15,
+      "interest_rate_reason": "Unstructured bar networking with no speakers or agenda — close to negative story 3; the tech theme (positive story 1) is too thin to offset it."
+    },
+    {
       "id": "evt_2027_0128_apth-isth-workshop",
       "name": "APTH–ISTH Workshop 2027 (Thrombosis & Haemostasis)",
       "tag": "science",
@@ -37,6 +49,18 @@
       "url": "https://apth.pt/apth-isth-workshop/",
       "interest_rate": 15,
       "interest_rate_reason": "Specialized clinical/laboratory medical workshop for hematology professionals — no resonance with business-pitch, guided-tour, adrenaline, craft, or live-music story dimensions; narrow professional audience."
+    },
+    {
+      "id": "evt_2027_0129_astrology-evening",
+      "name": "Under the Stars – An Astrology Evening",
+      "tag": "art",
+      "date": "2027-01-29T19:30:00+00:00",
+      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
+      "price": "€35",
+      "description": "Themed astrology evening at Look.Sharp Café, 19:30–22:00.",
+      "url": "https://www.look-sharp.net/events/p/astrology-evening",
+      "interest_rate": 15,
+      "interest_rate_reason": "No resonance with any positive story, and €35 for a themed café evening invites the premium-for-generic feeling of negative story 5."
     },
     {
       "id": "evt_2027_0226_fantasporto-film-festival",
