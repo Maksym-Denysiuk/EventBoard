@@ -15,18 +15,6 @@
   },
   "events": [
     {
-      "id": "evt_2026_1206_enfeites-de-natal-em-barro",
-      "name": "Enfeites de Natal em Barro (Clay Christmas Ornaments)",
-      "tag": "art",
-      "date": "2026-12-06T11:00:00+00:00",
-      "location": "Largo do Amor de Perdição, Porto",
-      "price": "Free",
-      "description": "Free outdoor family workshop by PAZ – Performing Arts Zone: children (4+) and parents shape and paint quick-drying clay Christmas ornaments. Runs 11:00–13:00 and 15:00–18:00; Portuguese.",
-      "url": "https://www.agenda-porto.pt/en/evento/0612-enfeites-de-natal-em-barro/",
-      "interest_rate": 15,
-      "interest_rate_reason": "Hands-on craft touches positive story 4, but it's a children's activity in a busy public square with air-dry clay — little adult value, crowded (negative story 2)."
-    },
-    {
       "id": "evt_2026_1217_porto-future-tech-networking",
       "name": "Porto Future Tech – Casual Networking",
       "tag": "community",
