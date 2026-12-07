@@ -713,6 +713,17 @@
       "interest_rate_reason": "English-language show, sit-and-enjoy with no performing required (positive stories 2/5 spirit); large arena and unconfirmed start time keep it moderate."
     },
     {
+      "id": "evt_2027_0402_benjamin-clementine-back-to-basics",
+      "name": "Benjamin Clementine – Back to Basics (solo tour)",
+      "tag": "music",
+      "date": "2027-04-02T21:30:00+01:00",
+      "location": "Coliseu Porto Ageas (Sala Principal), R. de Passos Manuel 137, Porto",
+      "price": "From €47 (aggregator-listed; confirm with box office)",
+      "description": "Solo 'Back to Basics' tour by the Mercury Prize-winning singer-songwriter, second of 11 Portuguese dates (Braga the night before). Tickets went on sale 27 Nov 2026. Start time per Eventworld listing; not confirmed by the organizer.",
+      "interest_rate": 58,
+      "interest_rate_reason": "Stripped-back solo gig, nothing to organise or perform — matches positive story 5, but a large 3,000+ seat hall rather than a small venue and a premium-ish price (negative story 5 risk)."
+    },
+    {
       "id": "evt_2027_0405_simple-minds-super-bock-arena",
       "name": "Simple Minds – Sacrosanct Tour",
       "tag": "music",
