@@ -17,90 +17,6 @@
   },
   "events": [
     {
-      "id": "evt_2026_1206_oficina-josefina-experimentar-luzes",
-      "name": "Experimentar Luzes",
-      "tag": "art",
-      "date": "2026-12-06T10:00:00+00:00",
-      "location": "Oficina Josefina, Av. Camilo 224, Porto",
-      "price": "Price not published (see oficinajosefina.com)",
-      "description": "Hands-on light-based creative workshop at Oficina Josefina exploring artistic techniques with light — a relaxed, exploratory craft session.",
-      "url": "https://www.oficinajosefina.com/",
-      "interest_rate": 60,
-      "interest_rate_reason": "Hands-on exploratory craft workshop, small-group and low-pressure — matches positive story 4's craft-workshop appeal."
-    },
-    {
-      "id": "evt_2026_1206_ceramica-ao-domingo",
-      "name": "Cerâmica ao Domingo (Sunday Ceramics Session)",
-      "tag": "art",
-      "date": "2026-12-06T11:00:00+00:00",
-      "location": "doBarro, R. da Alegria 246, Porto",
-      "price": "€40",
-      "description": "Relaxed 2-hour guided clay session (11:00–13:00) for friends, families and groups to experiment at their own pace; no experience needed. Listed as in English; 6+.",
-      "url": "https://dobarro.art/",
-      "interest_rate": 66,
-      "interest_rate_reason": "English-language, no-pressure hands-on clay session — matches positive story 4; family-oriented mix slightly dilutes it."
-    },
-    {
-      "id": "evt_2026_1206_oficina-josefina-globos-de-neve",
-      "name": "A Magia dos Globos de Neve",
-      "tag": "art",
-      "date": "2026-12-06T11:30:00+00:00",
-      "location": "Oficina Josefina, Av. Camilo 224, Porto",
-      "price": "Price not published (see oficinajosefina.com)",
-      "description": "Hands-on decorative-craft workshop at Oficina Josefina making a keepsake snow globe.",
-      "url": "https://www.oficinajosefina.com/",
-      "interest_rate": 58,
-      "interest_rate_reason": "Hands-on decorative-craft keepsake session — matches positive story 4's made-with-my-hands appeal, similar to other keepsake-style workshops."
-    },
-    {
-      "id": "evt_2026_1206_oficina-josefina-pintar-azulejo",
-      "name": "O Que Eu Desejo é Pintar um Azulejo",
-      "tag": "art",
-      "date": "2026-12-06T15:00:00+00:00",
-      "location": "Oficina Josefina, Av. Camilo 224, Porto",
-      "price": "Price not published (see oficinajosefina.com)",
-      "description": "Hands-on Portuguese azulejo tile-painting workshop at Oficina Josefina — a creative, artisanal painting session.",
-      "url": "https://www.oficinajosefina.com/",
-      "interest_rate": 66,
-      "interest_rate_reason": "Hands-on tile-painting craft workshop, small-group and low-pressure — matches positive story 4's craft-workshop appeal, consistent with other azulejo-painting sessions."
-    },
-    {
-      "id": "evt_2026_1206_lets-have-a-pattern",
-      "name": "Let's have a Pattern (Collective Embroidery Workshop)",
-      "tag": "art",
-      "date": "2026-12-06T15:00:00+00:00",
-      "location": "Wôdu Studio, R. de Costa Cabral 622, Porto",
-      "price": "€30 (materials included)",
-      "description": "Three-hour collective workshop (15:00–18:00): participants draw large flowing abstract lines on a shared cloth, fill the enclosed spaces with their own patterns and colours, then the cloth is cut into equal pieces and each person takes a fragment home to embroider with wool stitches. Adults (18+). Language: Portuguese.",
-      "url": "https://www.viajacomwodu.pt/workshops/",
-      "interest_rate": 62,
-      "interest_rate_reason": "Small hands-on craft session, relaxed pace, take something home — matches positive story 4; Portuguese-only instruction trims the score."
-    },
-    {
-      "id": "evt_2026_1206_music-quiz-natal",
-      "name": "Music Quiz (Edição de Natal)",
-      "tag": "tournament",
-      "date": "2026-12-06T16:00:00+00:00",
-      "location": "Espaço Cultural Jubilant, Av. de Fernão de Magalhães 619, Porto",
-      "price": "€3",
-      "description": "Christmas edition of the venue's music quiz, billed as the last quiz of the year. Sunday afternoon at 16:00. Language not stated (listing is in Portuguese).",
-      "url": "https://www.agenda-porto.pt/en/evento/music-quiz-1796394772188/",
-      "interest_rate": 35,
-      "interest_rate_reason": "Cheap, structured, low-pressure game afternoon — loose fit to positive story 4's relaxed-quest feel; likely Portuguese-language and requires active participation, so only a modest score."
-    },
-    {
-      "id": "evt_2026_1206_jane-monheit",
-      "name": "Jane Monheit – I Am In Love! (Monheit Sings Porter)",
-      "tag": "music",
-      "date": "2026-12-06T19:00:00+00:00",
-      "location": "Casa da Música, Av. da Boavista 604-610, Porto",
-      "price": "€28–35",
-      "description": "US jazz vocalist Jane Monheit performs a programme of Cole Porter songs from the Great American Songbook. Seated concert at Casa da Música, 19:00.",
-      "url": "https://casadamusica.com/event/jane-monheit",
-      "interest_rate": 55,
-      "interest_rate_reason": "Seated live concert with good sound and no need to interact — positive story 5, though a concert hall rather than a small venue and a mid-range ticket."
-    },
-    {
       "id": "evt_2026_1207_great-minds-think-business",
       "name": "Great Minds Think Business",
       "tag": "business",
@@ -701,6 +617,18 @@
       "interest_rate_reason": "Small intimate venue live gig — strong match to positive story 5 (good sound, energy in the room, no obligation to socialize); tempered slightly since the show is already sold out."
     },
     {
+      "id": "evt_2027_0213_candlelight-coldplay-bolsa",
+      "name": "Candlelight: Coldplay & Imagine Dragons",
+      "tag": "music",
+      "date": "2027-02-13T19:30:00+00:00",
+      "location": "Palácio da Bolsa, Porto",
+      "price": "From €25.50",
+      "description": "Candlelit string-ensemble tribute concert playing Coldplay and Imagine Dragons arrangements in the Palácio da Bolsa. Tribute show, not affiliated with the artists.",
+      "url": "https://feverup.com/porto/candlelight-summer",
+      "interest_rate": 40,
+      "interest_rate_reason": "Seated, no-decisions evening concert (story 2/5), but a generic tribute format at a premium price risks negative story 5."
+    },
+    {
       "id": "evt_2027_0213_as-tres-guitarras",
       "name": "AS TRÊS GUITARRAS",
       "tag": "music",
@@ -795,6 +723,18 @@
       "url": "https://echoboomer.pt/?p=311908",
       "interest_rate": 52,
       "interest_rate_reason": "Live music with energy in the room (positive story 5) but a large arena and a wide price range up to €140 (negative story 5)."
+    },
+    {
+      "id": "evt_2027_0410_alcest-hard-club",
+      "name": "Alcest – Europe 2027 Tour",
+      "tag": "music",
+      "date": "2027-04-10T21:30:00+01:00",
+      "location": "Hard Club, Praça do Infante 95, Porto",
+      "price": "From €30",
+      "description": "French blackgaze pioneers Alcest (Neige and Winterhalter) play Porto on their Europe 2027 tour, blending black metal with shoegaze, dream pop and post-rock. Mid-size club venue; one of only two Portuguese dates.",
+      "url": "https://www.wook.pt/en/bilheteira/eventos/alcest/33795094",
+      "interest_rate": 60,
+      "interest_rate_reason": "Atmospheric live gig at a small venue, no need to talk to anyone — matches positive story 5."
     },
     {
       "id": "evt_2027_0416_luisa-sonza-porto",
