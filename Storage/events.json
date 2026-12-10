@@ -17,102 +17,6 @@
   },
   "events": [
     {
-      "id": "evt_2026_1207_great-minds-think-business",
-      "name": "Great Minds Think Business",
-      "tag": "business",
-      "date": "2026-12-07T16:20:00+00:00",
-      "location": "FLUP – Faculdade de Letras da U.Porto, Sala de Reuniões 1 (2nd floor), Porto",
-      "price": "Free",
-      "description": "Talk on entrepreneurship and turning ideas into concrete projects: entrepreneurs share first-hand accounts of starting a company and the challenges involved. Speakers are not named on the listing. Ages 16+. Language: likely Portuguese (listing is in Portuguese).",
-      "url": "https://www.agenda-porto.pt/en/evento/great-minds-think-business/",
-      "interest_rate": 38,
-      "interest_rate_reason": "Structured founder talks on how to start and run a business — positive story 1; unnamed speakers, student-level setting and probable Portuguese-only delivery hold it down."
-    },
-    {
-      "id": "evt_2026_1207_sara-correia-super-bock-arena",
-      "name": "Sara Correia – Super Bock Arena",
-      "tag": "music",
-      "date": "2026-12-07T21:30:00+00:00",
-      "location": "Super Bock Arena – Pavilhão Rosa Mota, Porto",
-      "price": "€20–€90",
-      "description": "Rising fado star Sara Correia — currently the 3rd most-streamed female artist in Portugal on Spotify — performs a seated arena show driven by her hit single \"Avisem Que Eu Cheguei\" and anticipation for her new album.",
-      "url": "https://www.superbockarena.pt/evento/sara-correia/",
-      "interest_rate": 55,
-      "interest_rate_reason": "Large seated arena fado show — decent passive live-music resonance with positive story 5/2, tempered by arena scale."
-    },
-    {
-      "id": "evt_2026_1207_torquoise-daniel-catarino",
-      "name": "Torquoise + Daniel Catarino – Não se Passa Nada às Segundas",
-      "tag": "music",
-      "date": "2026-12-07T21:30:00+00:00",
-      "location": "RCA – Radioclube Agramonte / Espaço Agra, R. João Martins Branco 180, Porto",
-      "price": "€9 (€7 pre-sale)",
-      "description": "Double-bill gig in RCA's Monday-night series 'Não se Passa Nada às Segundas' with Torquoise and Daniel Catarino. 21:30, ages 16+.",
-      "url": "https://www.espacoagra.pt/pt/docs/programa_rca/",
-      "interest_rate": 60,
-      "interest_rate_reason": "Cheap live gig in a small room, just show up and listen — matches positive story 5; low price avoids negative story 5."
-    },
-    {
-      "id": "evt_2026_1208_sara-correia-super-bock-arena-2",
-      "name": "Sara Correia – Super Bock Arena (2nd Show)",
-      "tag": "music",
-      "date": "2026-12-08T18:00:00+00:00",
-      "location": "Super Bock Arena – Pavilhão Rosa Mota, Porto",
-      "price": "€20–€90",
-      "description": "A second added date for fado star Sara Correia's Super Bock Arena run, following high demand for her December 7 show, with an earlier evening start time.",
-      "url": "https://www.superbockarena.pt/evento/sara-correia/",
-      "interest_rate": 55,
-      "interest_rate_reason": "Large seated arena fado show — same profile as the December 7 date, decent match to positive story 5/2, arena scale."
-    },
-    {
-      "id": "evt_2026_1208_edenmoor-case",
-      "name": "The Edenmoor Case – Mystery & Clue-Solving Game: The Late Professor",
-      "tag": "immersive-game",
-      "date": "2026-12-08T19:00:00+00:00",
-      "location": "Portal, R. de Álvares Cabral 420, Porto",
-      "price": "€15",
-      "description": "Teams play detectives in a casual pub setting: examine evidence, follow leads on a laptop and connect clues to solve a mystery (19:00–22:00). Suited to groups of friends, newcomers and puzzle fans. Language: English.",
-      "url": "https://www.edenmoor.eu/register?event=579ec205-35a9-4a4f-8790-72091c251313",
-      "interest_rate": 62,
-      "interest_rate_reason": "Structured story-driven quest in a small-group setting, English-language, fair price — matches the 'quest' in positive story 4 with a clear reason to be there (avoids negative story 3)."
-    },
-    {
-      "id": "evt_2026_1208_social-chess-games",
-      "name": "Social Chess Games",
-      "tag": "tournament",
-      "date": "2026-12-08T19:00:00+00:00",
-      "location": "Nope Bar (Nope Pelmeni & Dumplings Bar), Rua de Miguel Bombarda 316, Porto",
-      "price": "No fee listed on Meetup",
-      "description": "Weekly Tuesday chess night (19:00–23:00) with dumplings, beer and cocktails. All skill levels welcome; bring your own chess set if you have one. Casual games and meeting people rather than a formal tournament. Listing in English and Portuguese. Repeats every Tuesday.",
-      "url": "https://www.meetup.com/nope-pelmeni-bar-friends/events/317486242/",
-      "interest_rate": 35,
-      "interest_rate_reason": "Low-pressure game night with a built-in activity, so not the aimless bar networking of negative story 3 — but small turnout (4 RSVPs) and no strong tie to any positive story."
-    },
-    {
-      "id": "evt_2026_1209_sakamoto-1996",
-      "name": "Sakamoto 1996 – Multimedia Concert",
-      "tag": "music",
-      "date": "2026-12-09T21:00:00+00:00",
-      "location": "Casa da Música, Av. da Boavista 604-610, Porto",
-      "price": "€17–34",
-      "description": "A piano, violin and cello trio led by pianist João Vasco revisits Ryuichi Sakamoto's album '1996' from its original, rarely performed scores — including music from The Last Emperor, Babel, Merry Christmas Mr. Lawrence and Wuthering Heights — with a strong video-art/multimedia component.",
-      "url": "https://casadamusica.com/event/sakamoto-1996/",
-      "interest_rate": 60,
-      "interest_rate_reason": "Seated, immersive live concert with nothing to decide and no need to socialise — positive story 5 (and the resting principle of story 2); fair price range."
-    },
-    {
-      "id": "evt_2026_1209_lemonade-standup",
-      "name": "A Lemonade Stand-up Comedy",
-      "tag": "performance",
-      "date": "2026-12-09T21:00:00+00:00",
-      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
-      "price": "Free (donation-based entry options)",
-      "description": "English-language stand-up night at Look.Sharp with a lineup of comedians, 21:00–22:30. Ages 12+. Recurs on select Wednesday evenings.",
-      "url": "https://www.look-sharp.net/events/p/lemonade-standup",
-      "interest_rate": 42,
-      "interest_rate_reason": "English-language show where you just sit back and watch — the resting principle in positive story 2; free entry removes rip-off risk (negative story 5), but open-mic-style comedy is outside the core stories."
-    },
-    {
       "id": "evt_2026_1210_power-hour-fintech-cmvm",
       "name": "Power Hour #28 – FinTech Innovation with CMVM",
       "tag": "business",
@@ -423,6 +327,18 @@
       "url": "https://www.timeout.pt/porto/pt/noite/passagem-de-ano-no-wow",
       "interest_rate": 36,
       "interest_rate_reason": "Organised, ticketed NYE with views and fireworks is effortless (positive story 2), but risks crowding and premium-priced generic party feel (negative stories 2 and 5)."
+    },
+    {
+      "id": "evt_2027_0105_miguel-araujo-antonio-zambujo-coliseu",
+      "name": "Miguel Araújo & António Zambujo – Os Ujos (Coliseu run)",
+      "tag": "music",
+      "date": "2027-01-05T21:30:00+00:00",
+      "location": "Coliseu Porto Ageas, R. de Passos Manuel 137, Porto",
+      "price": "Not confirmed in verified sources — see Ticketline (on sale since 10 June 2026)",
+      "description": "Five-night Porto run (5–9 January 2027) of the Miguel Araújo and António Zambujo duo at the Coliseu, part of a 10-concert Coliseus tour. Start time 21:30 per third-party listings for the 8th/9th; exact per-night times not confirmed.",
+      "url": "https://24noticias.sapo.pt/vida/artigos/os-ujos-estao-de-volta-antonio-zambujo-e-miguel-araujo-anunciam-dez-concertos-nos-coliseus",
+      "interest_rate": 50,
+      "interest_rate_reason": "Large-hall concert, seated, no decisions required — echoes positive story 5, but big venue and Portuguese-language rather than a small-room gig; price unconfirmed."
     },
     {
       "id": "evt_2027_0106_cirque-du-soleil-ovo",
