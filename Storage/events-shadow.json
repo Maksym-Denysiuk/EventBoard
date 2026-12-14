@@ -11,7 +11,8 @@
     "nightlife": "Nightlife",
     "film": "Film",
     "science": "Science",
-    "immersive-game": "Immersive Game"
+    "immersive-game": "Immersive Game",
+    "performance": "Performance"
   },
   "events": [
     {
@@ -49,6 +50,18 @@
       "url": "https://www.look-sharp.net/events/p/astrology-evening",
       "interest_rate": 15,
       "interest_rate_reason": "No resonance with any positive story, and €35 for a themed café evening invites the premium-for-generic feeling of negative story 5."
+    },
+    {
+      "id": "evt_2027_0206_guidance-2027",
+      "name": "GUIdance 2027 – International Contemporary Dance Festival",
+      "tag": "performance",
+      "date": "2027-02-06T21:30:00+00:00",
+      "location": "Centro Cultural Vila Flor and other A Oficina venues, Guimarães",
+      "price": "Programme and prices not yet published",
+      "description": "16th edition of Guimarães' international contemporary dance festival (6–14 Feb 2027), theme 'Choreographing the Future', across A Oficina venues led by Centro Cultural Vila Flor. Programme not yet published; opening-night time assumed (evening slot).",
+      "url": "https://www.ccvf.pt/en/ciclos/20270206-guidance-2027/",
+      "interest_rate": 22,
+      "interest_rate_reason": "Contemporary dance festival ~50 km away with no published programme — doesn't resonate with any positive story; vague/unknown value risks negative story 5."
     },
     {
       "id": "evt_2027_0226_fantasporto-film-festival",
