@@ -17,150 +17,6 @@
   },
   "events": [
     {
-      "id": "evt_2026_1210_power-hour-fintech-cmvm",
-      "name": "Power Hour #28 – FinTech Innovation with CMVM",
-      "tag": "business",
-      "date": "2026-12-10T14:00:00+00:00",
-      "location": "UPTEC Asprela I, R. Alfredo Allen 455/461, Porto",
-      "price": "Free (limited spots — registration subject to selection)",
-      "description": "Session hosted by UPTEC with CMVM, Portugal's securities market regulator: presentations of CMVM Inov (the regulator's financial-innovation channel) and the Market4Growth Sandbox for testing capital-market solutions, an Ask Me Anything with pre-submitted questions, and office hours (15:30–16:30) for project-specific discussion. 14:00–16:00 plus office hours. ~17 going on Luma.",
-      "url": "https://luma.com/c4kor4ab",
-      "interest_rate": 50,
-      "interest_rate_reason": "Structured, speaker-led business session touching capital markets — positive story 1; regulatory focus is narrow and admission is by selection, a mild echo of negative story 4."
-    },
-    {
-      "id": "evt_2026_1210_som-desorganizado",
-      "name": "Som Desorganizado 2026 (9th edition)",
-      "tag": "music",
-      "date": "2026-12-10T19:00:00+00:00",
-      "location": "Sonoscopia Associação, R. de Silva Porto 217, Porto",
-      "price": "€6 per day / €12 three-day pass (dinner offered; 50% student discount)",
-      "description": "Three-day gathering (10–12 Dec) of experimental-sound concerts, talks and a workshop with community dinners by the fireplace. Thu: doors 19:00, dinner 19:30, concert 21:00. Fri: instrument-building workshop 14:30, talks 18:30, concerts 21:00 and 21:45. Sat: talks 18:00, Ban Lei 19:30, concert 21:00. Line-up includes Birgit Ulher & Nicolas Collins, Kacper Ziemianin, Gil Mac & Henrik Ferrara, K&A, Ban Lei, Erwan Keravec, plus talks with Patrick Klingenschmitt and Rui Reininho. Reservations by email to Sonoscopia.",
-      "url": "https://www.agenda-porto.pt/en/evento/som-desorganizado-2026/",
-      "interest_rate": 55,
-      "interest_rate_reason": "Tiny-venue live sets at a very low price with dinner included — positive story 5; experimental sound art is a niche taste and the communal dinner adds some social pressure."
-    },
-    {
-      "id": "evt_2026_1211_dinner-and-a-movie",
-      "name": "Dinner & A Movie – Home Alone 2",
-      "tag": "film",
-      "date": "2026-12-11T19:00:00+00:00",
-      "location": "Look.Sharp Café, R. de Cimo de Vila 41, Porto",
-      "price": "€22 per person (€44 pair ticket)",
-      "description": "Movie night with dinner at Look.Sharp Café: screening of Home Alone 2 at 19:00. A second edition on Wed 23 Dec at 19:00 shows National Lampoon's Christmas Vacation.",
-      "url": "https://www.look-sharp.net/events/p/dinner-movie-night",
-      "interest_rate": 38,
-      "interest_rate_reason": "Everything planned, just show up and rest — positive story 2's principle; but a familiar film plus café dinner risks the generic-for-the-price feeling of negative story 5."
-    },
-    {
-      "id": "evt_2026_1211_christmas-cabaret",
-      "name": "Christmas Cabaret – Hot Five Jazz & Blues Club",
-      "tag": "performance",
-      "date": "2026-12-11T23:00:00+00:00",
-      "location": "Hot Five Jazz & Blues Club, R. de Guerra Junqueiro 495, Porto",
-      "price": "€12.50–€250 (per aggregator listing; tickets via Fever)",
-      "description": "Christmas show mixing music, dance and theatre with singers, dancers and actors in an intimate jazz club; limited seating. Doors 22:00, show 23:00. Repeats Sat 12 Dec. Dates confirmed on the venue's own programme; time and price taken from the allevents listing.",
-      "url": "https://feverup.com/m/859677",
-      "interest_rate": 50,
-      "interest_rate_reason": "Staged show in a small club with good sound, no need to talk — positive story 5; late start and wide ticket spread raise a mild premium-price concern (negative story 5)."
-    },
-    {
-      "id": "evt_2026_1212_the-build-room",
-      "name": "The Build Room",
-      "tag": "tech",
-      "date": "2026-12-12T12:30:00+00:00",
-      "location": "NOLA 2.0, R. do Bolhão 124, Porto",
-      "price": "€5",
-      "description": "Three-hour Saturday session (12:30–15:30) for people already building with AI — Claude Code, agents, second brains, skills, MCPs. Coffee and introductions, a round on what everyone is working on, one attendee presents a project on screen for group discussion, then time on blockers. Small group (few seats); not a course. Runs every two weeks.",
-      "url": "https://www.meetup.com/the-build-room/events/317537000/",
-      "interest_rate": 68,
-      "interest_rate_reason": "Small structured AI working session with peers showing real projects — positive story 1 (AI workshops, trending topics); clear format avoids negative story 3, though it expects some participation."
-    },
-    {
-      "id": "evt_2026_1212_comboio-vouga-natal",
-      "name": "Comboio Histórico do Vouga – Especial Natal",
-      "tag": "trips",
-      "date": "2026-12-12T13:45:00+00:00",
-      "location": "Aveiro-Vouga station → Macinhata do Vouga (via Águeda), Aveiro district",
-      "price": "€42 adult (€26 child 4–12; €38 group 10+)",
-      "description": "CP's Christmas-decorated historic train from Aveiro to Macinhata do Vouga: Christmas fair, guided visit to the railway museum, pastel de Águeda, then time in Águeda for the Christmas lights; back in Aveiro 20:07. Also runs 13, 19, 20, 26, 27 Dec and 2–3 Jan. Tickets non-refundable.",
-      "url": "https://cp.pt/info/pt/w/vouga-natal",
-      "interest_rate": 48,
-      "interest_rate_reason": "Fully planned outing — show up and ride, no decisions (positive story 2); child-oriented elves theme and travel to Aveiro on your own reduce appeal."
-    },
-    {
-      "id": "evt_2026_1212_1-irishman-in-porto",
-      "name": "1 Irishman in Porto — Reece Kidd",
-      "tag": "performance",
-      "date": "2026-12-12T21:00:00+00:00",
-      "location": "Auditório CCOP, R. do Duque de Loulé 202, Porto",
-      "price": "Price not published (see Eventbrite listing)",
-      "description": "Irish comedian Reece Kidd brings his award-winning all-English stand-up show about storytelling, sharp characters and life as an Irishman abroad, with a support act.",
-      "url": "https://www.eventbrite.co.uk/e/1-irishman-in-porto-a-stand-up-comedy-show-in-english-9pm-tickets-1980098330409",
-      "interest_rate": 30,
-      "interest_rate_reason": "English-language stand-up in a small auditorium — a relaxed low-pressure evening out, only a mild echo of positive story 4's small-group, no-pressure appeal."
-    },
-    {
-      "id": "evt_2026_1212_worakls-misty-fest",
-      "name": "Worakls – Misty Fest",
-      "tag": "music",
-      "date": "2026-12-12T21:00:00+00:00",
-      "location": "Casa da Música, Sala 2, Av. da Boavista 604-610, Porto",
-      "price": "€32",
-      "description": "French producer Worakls performs solo, blending classical piano with electronic music in an immersive show between dance floor and orchestral concert.",
-      "url": "https://www.ticketline.pt/evento/worakls-misty-fest-105502",
-      "interest_rate": 68,
-      "interest_rate_reason": "Live gig in Casa da Música's smaller hall, immersive sound, no social pressure — matches positive story 5; fair price avoids negative story 5."
-    },
-    {
-      "id": "evt_2026_1212_black-heritage-gospel-choir",
-      "name": "Black Heritage Gospel Choir – The Soul of Gospel",
-      "tag": "music",
-      "date": "2026-12-12T21:00:00+00:00",
-      "location": "Vilar Oporto Hotel (Auditório), R. Arcediago Vanzeller 50, 4050-621 Porto",
-      "price": "€35–€50",
-      "description": "Gospel choir conducted by Jerry Calvin Smith, featuring members of the Mississippi Mass Choir, tracing gospel from its Southern plantation roots to urban and contemporary forms. ~90 minutes, no intermission; doors 20:00. English-language repertoire.",
-      "url": "https://www.bol.pt/Comprar/Bilhetes/176347-black_heritage_gospel_choir_the_soul_of_gospel-vilar_oporto_hotel/",
-      "interest_rate": 50,
-      "interest_rate_reason": "Seated live concert, no interaction needed (positive story 5), but hotel-auditorium setting and €35–50 for a touring choir show risk the generic/premium letdown of negative story 5"
-    },
-    {
-      "id": "evt_2026_1212_maquina-scuru-fitchadu",
-      "name": "MAQUINA. + Scúru Fitchádu – gnration",
-      "tag": "music",
-      "date": "2026-12-12T21:30:00+00:00",
-      "location": "Blackbox, gnration, Praça Conde de Agrolongo 123, Braga",
-      "price": "€12",
-      "description": "Joint residency show: Lisbon krautrock-techno trio MAQUINA. with Scúru Fitchádu (punk/industrial/funaná) — standing, loud, high-energy Blackbox set co-produced with Porto promoter Machamba.",
-      "url": "https://www.gnration.pt/en/event/2026/maquina-scuru-fitchadu/",
-      "interest_rate": 66,
-      "interest_rate_reason": "High-energy standing gig in a small room, cheap — positive story 5 with some adrenaline (story 3)"
-    },
-    {
-      "id": "evt_2026_1213_oficina-josefina-feitico-dos-saboes",
-      "name": "O Feitiço dos Sabões",
-      "tag": "art",
-      "date": "2026-12-13T11:30:00+00:00",
-      "location": "Oficina Josefina, Av. Camilo 224, Porto",
-      "price": "Price not published (see oficinajosefina.com)",
-      "description": "Hands-on soap-making craft workshop at Oficina Josefina — a relaxed, no-experience-needed session working with natural materials.",
-      "url": "https://www.oficinajosefina.com/",
-      "interest_rate": 60,
-      "interest_rate_reason": "Introductory hands-on soap-making craft session — matches positive story 4's relaxed, made-with-my-hands workshop appeal."
-    },
-    {
-      "id": "evt_2026_1213_glenn-miller-orchestra",
-      "name": "Glenn Miller Orchestra – In Christmas Mood",
-      "tag": "music",
-      "date": "2026-12-13T21:30:00+00:00",
-      "location": "Casa da Música (Sala Suggia), Av. da Boavista 604-610, 4149-071 Porto",
-      "price": "€37.50",
-      "description": "The Glenn Miller Orchestra, founded in 1956 and conducted by Ray McVay, returns to Sala Suggia with a Christmas big-band programme of timeless Glenn Miller hits.",
-      "url": "https://casadamusica.com/event/glenn-miller-orchestra/?selected_session=49347",
-      "interest_rate": 55,
-      "interest_rate_reason": "Live big band with strong room sound at Casa da Música, just show up and enjoy (positive story 5); large hall and nostalgia-tour format keep it from scoring higher"
-    },
-    {
       "id": "evt_2026_1216_realtalks-art-of-acceptance",
       "name": "RealTalks ft. Chandni – The Art of Acceptance",
       "tag": "community",
@@ -365,6 +221,18 @@
       "interest_rate_reason": "Small-group guided quest with dinner included and the story run for you — matches positive story 4 ('quest') and story 2's 'just show up' principle."
     },
     {
+      "id": "evt_2027_0113_luis-de-matos-impossivel",
+      "name": "Luis de Matos – Impossível ao Vivo 2027",
+      "tag": "performance",
+      "date": "2027-01-13T21:30:00+00:00",
+      "location": "Coliseu Porto Ageas, R. de Passos Manuel 137, Porto",
+      "price": "Price not confirmed for 2027 (tickets via Ticketline; 2024 edition €26–120)",
+      "description": "Annual large-scale illusion show hosted by Luis de Matos, renewed each year; the 2027 edition features Aaron Crow (BE), Darcy Oake (CA), Norbert Ferré (FR), Sacred Riana (ID), Joana Almeida and Momentum Crew. Runs 13–17 Jan: Wed–Fri 21:30, Sat 16:30 & 21:30, Sun 16:30. Dates/times per VisitPortugal listing (official page bot-protected); 2027 prices not published at time of research.",
+      "url": "https://www.visitportugal.com/en/node/516737",
+      "interest_rate": 55,
+      "interest_rate_reason": "Polished seated spectacle — just show up and watch, partial match to positive story 2 (no decisions) and story 4's evening-show element; non-music so weaker than story 5."
+    },
+    {
       "id": "evt_2027_0116_lisbon-film-orchestra-our-stories",
       "name": "Lisbon Film Orchestra – Our Stories",
       "tag": "music",
@@ -375,6 +243,30 @@
       "url": "https://www.superbockarena.pt/evento/lisbon-film-orchestra-our-stories/",
       "interest_rate": 65,
       "interest_rate_reason": "Large-scale orchestral spectacle with 120 performers — passive, immersive live-music experience matching positive story 5, arena scale caps the intimacy."
+    },
+    {
+      "id": "evt_2027_0116_djrum-gare-porto",
+      "name": "Djrum – Gare Porto",
+      "tag": "nightlife",
+      "date": "2027-01-16T23:00:00+00:00",
+      "location": "Gare Porto, Rua da Madeira 182, Porto",
+      "price": "Ticketed (capacity-limited to 500 tickets); price not confirmed",
+      "description": "Club night with acclaimed UK electronic producer/DJ Djrum (active since 2010, known for breakbeat/jazz-inflected sets) at Gare Porto, 23:00–06:00, limited to 500 tickets. Date/time confirmed via Techno Airlines and Shotgun listings; ticket price not retrievable (Shotgun/RA blocked automated access).",
+      "url": "https://shotgun.live/en/events/djrum-2",
+      "interest_rate": 45,
+      "interest_rate_reason": "Small-capacity club night with a respected DJ — partial match to positive story 5 (energy in the room, no need to talk); late-night club format and unknown price keep it mid."
+    },
+    {
+      "id": "evt_2027_0122_decolonized-porto-standup",
+      "name": "Decolonized: Porto – StandUp Comedy in English",
+      "tag": "performance",
+      "date": "2027-01-22T20:30:00+00:00",
+      "location": "Nope Pelmeni and Dumplings Bar, R. de Miguel Bombarda 316, Porto",
+      "price": "Ticketed (1 ticket per person; price not shown on listing; drinks not included)",
+      "description": "English-language stand-up show by Lisbon comedians Rodrigo Oliveira and Brandon Aguirre about identity, modern Europe and 'history's hangover', with an MC; about an hour, suitable for solo attendees. Organised by Dancing Boxes; refunds up to 7 days before. Language: English.",
+      "url": "https://www.eventbrite.com/e/decolonized-porto-standup-comedy-in-english-tickets-2005725652419",
+      "interest_rate": 40,
+      "interest_rate_reason": "Small-venue English show where you can just sit and enjoy — loosely echoes positive story 5's low-pressure vibe; short bar-based format carries some negative story 2/5 risk."
     },
     {
       "id": "evt_2027_0123_new-year-vision-board-workshop",
@@ -557,6 +449,18 @@
       "interest_rate_reason": "Intimate acoustic guitar trio recital at a proper concert hall — good match to positive story 5 (quality sound, no need to socialize), though the seated/formal format is less club-gig energy."
     },
     {
+      "id": "evt_2027_0214_nouvelle-vague-casa-da-musica",
+      "name": "Nouvelle Vague – A Date with Depeche Mode",
+      "tag": "music",
+      "date": "2027-02-14T21:00:00+00:00",
+      "location": "Casa da Música, Av. da Boavista 604-610, Porto",
+      "price": "€28–30 (per Sábado/Lusa tour announcement)",
+      "description": "French bossa-nova/new-wave collective Nouvelle Vague presents its seventh album 'A Date with Depeche Mode' — thirteen Depeche Mode songs reimagined with Brazilian musicians — on the last of five Portuguese dates (promoter Symbiose). Valentine's Day show. Start time not published at time of research; evening slot assumed based on venue's typical scheduling.",
+      "url": "https://www.sabado.pt/gps/detalhe/nouvelle-vague-apresentam-novo-album-em-cinco-concertos-em-portugal-em-2027",
+      "interest_rate": 62,
+      "interest_rate_reason": "Distinctive live concert in a top-sound hall at a fair price — strong match to positive story 5; no premium-generic risk (negative story 5)."
+    },
+    {
       "id": "evt_2027_0218_essencia-do-vinho",
       "name": "Essência do Vinho – Porto 2027",
       "tag": "art",
@@ -569,6 +473,30 @@
       "interest_rate_reason": "Large-scale wine-tasting fair with masterclasses — strong resonance with the tastings dimension and positive story 2's wine appeal, tempered by crowded commercial-fair scale compared to an intimate guided regional tour."
     },
     {
+      "id": "evt_2027_0226_agir-paulo-de-carvalho",
+      "name": "AGIR & Paulo de Carvalho",
+      "tag": "music",
+      "date": "2027-02-26T21:30:00+00:00",
+      "location": "Coliseu Porto Ageas, R. de Passos Manuel 137, Porto",
+      "price": "Price not published at time of research",
+      "description": "Father-and-son concert uniting pop artist AGIR and veteran singer Paulo de Carvalho in a show celebrating Portuguese music across two generations (promoter Sons em Trânsito). Portuguese-language. Date per VisitPortugal; 21:30 start per allevents listing.",
+      "url": "https://www.visitportugal.com/en/node/527005",
+      "interest_rate": 45,
+      "interest_rate_reason": "Live concert in a classic hall fits positive story 5, but Portuguese-language pop in a large room is a weaker match than an intimate gig."
+    },
+    {
+      "id": "evt_2027_0305_david-fonseca-theatro-circo",
+      "name": "David Fonseca – Theatro Circo",
+      "tag": "music",
+      "date": "2027-03-05T21:30:00+00:00",
+      "location": "Theatro Circo (Sala Principal), Av. da Liberdade 697, Braga",
+      "price": "€25",
+      "description": "Portuguese singer-songwriter David Fonseca presents his long-awaited new album of originals in a show built around how his ideas become songs — music combined with visuals, objects and unexpected theatrical elements. Main hall, ages 6+. In Braga (~50 km from Porto). Sings mostly in English.",
+      "url": "https://theatrocirco.com/en/event/davidfonseca-en/",
+      "interest_rate": 55,
+      "interest_rate_reason": "Intimate, visually staged concert in a historic theatre at a fair price — good match to positive story 5; Braga travel slightly reduces appeal."
+    },
+    {
       "id": "evt_2027_0306_salvador-sobral-casa-da-musica",
       "name": "Salvador Sobral – A Flor do Recomeço",
       "tag": "music",
@@ -579,6 +507,18 @@
       "url": "https://casadamusica.com/event/salvador-sobral-5/?selected_session=54261",
       "interest_rate": 58,
       "interest_rate_reason": "Great-sound seated concert where you just enjoy the music (positive story 5); large hall rather than small-venue energy."
+    },
+    {
+      "id": "evt_2027_0312_lasso-hard-club",
+      "name": "Lasso – Hard Club",
+      "tag": "music",
+      "date": "2027-03-12T19:00:00+00:00",
+      "location": "Hard Club, Praça do Infante 95, Porto",
+      "price": "From €40",
+      "description": "Venezuelan Latin-pop artist Lasso returns to Porto for a headline show at Hard Club (doors 19:00). Spanish-language. Details from Songkick listing only; not yet corroborated on the venue's own site.",
+      "url": "https://www.songkick.com/concerts/43539617-lasso-at-hard-club",
+      "interest_rate": 38,
+      "interest_rate_reason": "Mid-size venue gig matches positive story 5 in format, but mainstream Spanish-language pop at €40 edges toward negative story 5 (premium for generic)."
     },
     {
       "id": "evt_2027_0313_ana-carolina-25-anas",
